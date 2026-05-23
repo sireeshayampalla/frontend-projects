@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 800px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 30px;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* Layout */
+.main {
+    display: flex;
+    margin-top: 20px;
+}
+
+.left-column {
+    width: 65%;
+    padding-right: 20px;
+}
+
+.right-column {
+    width: 35%;
+}
+
+/* Sections */
+section {
+    margin-bottom: 20px;
+}
+
+section h2 {
+    color: #2a6db0;
+    font-size: 16px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+}
+
+/* Items */
+.item {
+    margin-bottom: 15px;
+}
+
+.item h3 {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.item span {
+    font-size: 12px;
+    color: gray;
+}
+
+.item p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+/* Lists */
+ul {
+    padding-left: 18px;
+}
+
+ul li {
+    margin-bottom: 8px;
+    font-size: 13px;
+}

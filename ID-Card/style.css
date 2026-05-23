@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.id-card {
+    width: 400px;
+    background: #fff;
+    border: 8px solid #d9d9d9;
+    border-radius: 20px;
+    padding: 15px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Top Section */
+
+.top-section {
+    text-align: center;
+    position: relative;
+}
+
+.logo-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin: auto;
+    overflow: hidden;
+    border: 2px solid #999;
+}
+
+.logo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* BITS colorful letters */
+
+.bits-title {
+    margin-top: 10px;
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.bits-title .b {
+    color: #ff4d88;
+}
+
+.bits-title .i {
+    color: #d6d600;
+}
+
+.bits-title .t {
+    color: #ffd633;
+}
+
+.bits-title .s {
+    color: #3399ff;
+}
+
+.top-section h2 {
+    color: #556b2f;
+    font-size: 30px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* Rotated Rectangle Boxes */
+
+.rotated-box {
+    width: 35px;
+    height: 35px;
+    border: 3px solid;
+    position: absolute;
+    transform: rotate(45deg);
+    border-radius: 6px;
+}
+
+.box1 {
+    border-color: #ffcc00;
+    top: 15px;
+    right: 45px;
+}
+
+.box2 {
+    border-color: #3399ff;
+    top: 50px;
+    right: 10px;
+}
+
+.box3 {
+    border-color: #ff4d88;
+    top: 85px;
+    right: 45px;
+}
+
+/* College Name */
+
+.college-name {
+    text-align: center;
+    color: #ff3399;
+    font-size: 18px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Details */
+
+.details {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+.details p {
+    margin-bottom: 4px;
+}
+
+/* Photo */
+
+.photo {
+    width: 130px;
+    height: 160px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Student Info */
+
+.student-info {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.student-info h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.student-info p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Principal */
+
+.principal {
+    text-align: right;
+    margin-top: 25px;
+    font-weight: bold;
+    font-size: 18px;
+}
